@@ -9,8 +9,6 @@ Preferred tiles can be [OpenStreetMap tiles](https://wiki.openstreetmap.org/wiki
 
 Preferred JavaScript library can be [Leaflet](http://leafletjs.com/) because of its modular nature, easy api and lesser memory footprint, availability of several plugins, the code base is newer, and takes advantage of recent features of JavaScript, plus HTML5 and CSS3
 
-However when compared to OpenLayers, Leaflet lacks features OpenLayers supports, such as Web Feature Service (WFS) and native support for projections other than Google Web Mercator (EPSG 3857).
-
 ## Basics
 1. Maps generally use [Tiles](https://wiki.openstreetmap.org/wiki/Tiles) for showing the map images
 2. Tiles are rectangular fixed size images that are loaded at different zoom levels so as to get the feel of a single image being loaded and to overcome the resolution problem and map label display problems.
