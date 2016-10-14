@@ -7,7 +7,7 @@ The options for maps interaction api can be **_Leaflet, OpenLayers, Google Maps_
 
 Preferred tiles can be [OpenStreetMap tiles](https://wiki.openstreetmap.org/wiki/Tiles)
 
-Preferred JavaScript library can be Leaflet because of its modular nature, easy api and lesser memory footprint, availability of several plugins, the code base is newer, and takes advantage of recent features of JavaScript, plus HTML5 and CSS3
+Preferred JavaScript library can be [Leaflet](http://leafletjs.com/) because of its modular nature, easy api and lesser memory footprint, availability of several plugins, the code base is newer, and takes advantage of recent features of JavaScript, plus HTML5 and CSS3
 
 However when compared to OpenLayers, Leaflet lacks features OpenLayers supports, such as Web Feature Service (WFS) and native support for projections other than Google Web Mercator (EPSG 3857).
 
