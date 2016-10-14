@@ -40,6 +40,7 @@ However when compared to OpenLayers, Leaflet lacks features OpenLayers supports,
 
 ## Miscellaneous
 1. Refer [this](http://mikefowler.me/2014/06/10/drawing-geojson-in-a-canvas/) article which uses Mercator projection on a Mercator world map image and draws on it. This can be an excellent light weight solution to create a map from scratch
+2. We can use [Proj4.js](https://github.com/proj4js/proj4js) for [converting](http://stackoverflow.com/questions/22484363/drop-marker-with-3857-projection-in-leafletjs) between projection systems (or CRSs) 
 
 ## Todos
 1. Map stretching
