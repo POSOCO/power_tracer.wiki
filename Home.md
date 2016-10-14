@@ -40,3 +40,7 @@ However when compared to OpenLayers, Leaflet lacks features OpenLayers supports,
 
 ## Miscellaneous
 1. Refer [this](http://mikefowler.me/2014/06/10/drawing-geojson-in-a-canvas/) article which uses Mercator projection on a Mercator world map image and draws on it. This can be an excellent light weight solution to create a map from scratch
+
+## Todos
+1. Map stretching
+2. Draw inside the geoJSON boundaries only instead of bounding box
