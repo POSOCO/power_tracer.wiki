@@ -36,3 +36,7 @@ However when compared to OpenLayers, Leaflet lacks features OpenLayers supports,
 2. The custom drawing on the map canvas can be done by the function **drawingOnCanvas** that is exposed the Leaflet Canvas Overlay plugin. Inside  the function while drawing on the canvas, we provided with the variables _canvas, bounds, size, zoomScale, zoom, options_
 3. The example and source of this plugin can be found at [http://bl.ocks.org/sumbera/11114288](http://bl.ocks.org/sumbera/11114288)
 4. While drawing the data visualization on the canvas during the redraw or drawingOnCanvas method, if we consider the _zoom_ variable (precisely speaking **Math.pow(2,params.zoom)**), we can create a heatmap like visualization that will be varying according to the zoom
+5. Leaflet has a plugin [PointInLayer](https://github.com/mapbox/leaflet-pip) that uses [ray casting algorithm](https://github.com/substack/point-in-polygon/blob/master/index.js) to determine if a point is inside a geoJSON or not, but the processing overhead would be very high for this, since we have to evaluate for all points inside the layer polygon. So we can consider the geoJSON bounding box for visualization.
+
+## Miscellaneous
+1. Refer [this](http://mikefowler.me/2014/06/10/drawing-geojson-in-a-canvas/) article which uses Mercator projection on a Mercator world map image and draws on it. This can be an excellent light weight solution to create a map from scratch
