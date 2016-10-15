@@ -1,6 +1,6 @@
 Welcome to the power_tracer wiki!
 
-# Integrating spatial data visualization with our javascript apps
+# Integrating spatial/geographical data visualization with our javascript apps
 We can use tiles from [OpenStreetMap](https://www.openstreetmap.org) and hence make our maps application online or completely offline
 
 The options for maps interaction api can be **_Leaflet, OpenLayers, Google Maps_** (Google maps does not make it legal to download tiles for offline use so do not try to use it)
