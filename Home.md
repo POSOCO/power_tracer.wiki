@@ -1,6 +1,6 @@
 Welcome to the power_tracer wiki!
 
-# Integrating spatial/geographical data visualization with our javascript apps
+# Spatial/geographical data visualization with our javascript apps
 We can use tiles from [OpenStreetMap](https://www.openstreetmap.org) and hence make our maps application online or completely offline
 
 The options for maps interaction api can be **_Leaflet, OpenLayers, Google Maps_** (Google maps does not make it legal to download tiles for offline use so do not try to use it)
@@ -42,4 +42,4 @@ Preferred JavaScript library can be [Leaflet](http://leafletjs.com/) because of 
 
 ## Todos
 1. Map stretching
-2. Draw inside the geoJSON boundaries only instead of bounding box
+2. Draw inside the geoJSON boundaries only instead of bounding box -- Possible solution can be to first create the geoJSON polygon with a fill color and use that layer image as a filter image to color the points that are inside the filter only
